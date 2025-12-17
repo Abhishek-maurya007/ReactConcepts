@@ -9,16 +9,16 @@ import Projects from './pages/Projects'
 
 function App() {
   return (
-   <div className='mx-4'>
-    <Navbar />
-    <Routes>
-      <Route path='/' element={<Home />} />
-      <Route path='/about' element={<About />} />
-      <Route path='/contact' element={<Contact />} />
-      <Route path='/resume' element={<Resume />} />
-      <Route path='/projects' element={<Projects />} />
-    </Routes>
-   </div>
+    <div className='mx-4'>
+      <Navbar />
+      <Routes>
+        <Route path='/' element={<Home />} />
+        <Route path='/about' element={<About />} />
+        <Route path='/contact' element={<Contact />} />
+        <Route path='/resume' element={<Resume />} />
+        <Route path='/projects' element={<Projects />} />
+      </Routes>
+    </div>
   )
 }
 
